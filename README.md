@@ -101,8 +101,4 @@
 
 </details>
 
-## 关于这本书
-
-本书的章节编排参考了 [JeffLi1993 / saas-seo-playbook](https://github.com/JeffLi1993/saas-seo-playbook) 的分篇思路。
-
 [风暴增长官网](https://www.stormyincrement.com/) · [反馈问题](https://github.com/xuansc/stormyincrement-google-seo-guide/issues)
