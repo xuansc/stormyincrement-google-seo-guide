@@ -1,6 +1,6 @@
 # 第 16 课　定位流量下降，区分迁移故障与人工处置
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/google-penalty-recovery/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　按证据执行的恢复方案。
 

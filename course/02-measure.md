@@ -1,6 +1,6 @@
 # 第 2 课　从零接手 GSC、GA4 与询盘记录
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/gu-ge-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　一份可复查的基线。
 

@@ -1,6 +1,6 @@
 # 第 9 课　写一套英文分类页与产品详情页
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/gu-ge-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　买家可以直接使用的英文样稿。
 

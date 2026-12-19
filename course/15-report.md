@@ -1,6 +1,6 @@
 # 第 15 课　从搜索数据算到有效询盘与获客成本
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/local-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　一份有计算过程的月报。
 

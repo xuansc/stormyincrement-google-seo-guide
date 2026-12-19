@@ -1,6 +1,6 @@
 # 第 7 课　亲手排查收录、规范页、跳转和加载问题
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/gu-ge-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　技术修改前后对照单。
 

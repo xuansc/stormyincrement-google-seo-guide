@@ -1,6 +1,6 @@
 # 第 4 课　从英文原话扩词、清洗和分组
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/gu-ge-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　有取舍理由的关键词库。
 

@@ -1,6 +1,6 @@
 # 第 3 课　从网址清单找出影响询价的故障
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/enterprise-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　按业务影响排序的诊断单。
 

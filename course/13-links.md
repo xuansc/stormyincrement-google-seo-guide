@@ -1,6 +1,6 @@
 # 第 13 课　筛选高权重外链并逐条验收
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/gao-quan-zhong-wai-lian/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　竞品引用差距、联络信和验收单。
 

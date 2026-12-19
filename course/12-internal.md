@@ -1,6 +1,6 @@
 # 第 12 课　给新旧页面补内链，完成发布验收
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/enterprise-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　内链变更表与回归测试记录。
 

@@ -67,7 +67,7 @@
 - **查具体问题**　[13 篇专项指南](guide/README.md) · [离线网址检查工具](tools/README.md)
 
 <details>
-<summary>展开配套课，按风暴增长的服务环节练习</summary>
+<summary>展开 18 节配套课，查看每课要完成的任务</summary>
 
 | 学习单元 | 逐课阅读 | 你会完成什么 |
 |---|---|---|
@@ -103,6 +103,6 @@
 
 ## 关于这本书
 
-内容围绕[风暴增长的谷歌 SEO 服务](https://www.stormyincrement.com/fu-wu/gu-ge-seo/)和[官网公开项目](https://www.stormyincrement.com/cases/shine-seo/)展开。图解分篇的编排参考了 [JeffLi1993 / saas-seo-playbook](https://github.com/JeffLi1993/saas-seo-playbook)。本书的采购场景、文字和图表按制造业独立站重新编写。
+本书的章节编排参考了 [JeffLi1993 / saas-seo-playbook](https://github.com/JeffLi1993/saas-seo-playbook) 的分篇思路。
 
 [风暴增长官网](https://www.stormyincrement.com/) · [反馈问题](https://github.com/xuansc/stormyincrement-google-seo-guide/issues)

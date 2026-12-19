@@ -1,10 +1,10 @@
 # 第 11 课　把工程师的答复写成完整英文教程
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/seo-wen-zhang-dai-xie/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　可审稿的英文文章与修改说明。
 
-本课把[风暴增长的英文文章服务](https://www.stormyincrement.com/fu-wu/seo-wen-zhang-dai-xie/)拆成一次完整编辑工作。手头只有模拟来信、销售确认的分项询价方式和产品目录。目标是在不虚构技术参数的前提下，让读者发出一封更容易得到准确回复的邮件。
+今天要写一篇英文采购指南。手头只有模拟来信、销售确认的分项询价方式和产品目录。读者看完后，能否把两条产线的需求分别写清楚，让销售少追问一轮？
 
 ## 1　先改题，再写大纲
 

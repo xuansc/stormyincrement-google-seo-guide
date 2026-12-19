@@ -1,6 +1,6 @@
 # 第 5 课　读懂搜索结果，把关键词分给具体页面
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/local-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　竞品对照与页面规划表。
 

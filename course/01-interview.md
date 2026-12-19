@@ -1,6 +1,6 @@
 # 第 1 课　把询盘拆成产品、采购条件和内容缺口
 
-[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[风暴增长相关服务](https://www.stormyincrement.com/fu-wu/local-seo/)
+[课程目录](README.md)　·　[练习资料](lab/README.md)　·　[全书大纲](../OUTLINE.md)
 
 **本课交付**　业务访谈纪要与证据清单。
 
