@@ -6,7 +6,7 @@
 
 这件事没问清，买家就可能看不懂销售报的两个总价。做网站也一样。买家想买材料、找人加工，还是比较两种方案？答案决定了该选哪些关键词、网页上该放什么。我们从这封邮件讲起，跟着采购员找产品、请工程师核对资料、向销售询价，最后再看哪些生意是从 Google 搜索来的。
 
-**[开始阅读](chapters/00-01-start.md)　·　[全书大纲](OUTLINE.md)　·　[图解索引](images/README.md)　·　[配套实操课](course/README.md)　·　[下载全书与练习 ZIP](https://github.com/xuansc/stormyincrement-google-seo-guide/archive/refs/heads/main.zip)**
+**[开始阅读](chapters/00-01-start.md)　·　[全书大纲](OUTLINE.md)　·　[图解索引](images/README.md)　·　[下载全书与练习 ZIP](https://github.com/xuansc/stormyincrement-google-seo-guide/archive/refs/heads/main.zip)**
 
 ![从搜索到报价，买家需要找到采购入口、核对资料版本，再分项提交需求。](images/00-02-map.svg)
 
@@ -63,42 +63,7 @@
 正文讲买家怎么选购工程塑料。到了实操课，你来接手一家工业过滤企业的网站，试试同样的方法能不能用在另一类订单上。练习中的邮件、型号、费用和业绩数据都是模拟的。
 
 - **想学操作**　[18 课实战教程](course/README.md) · [原始数据](course/lab/README.md) · [五份交付答案](course/answers/README.md) · [结课作业](course/final.md)
-- **正在做网站**　[十步项目流程与 90 天排期](workflow/README.md) · [22 份模板](templates/README.md) · [保温杯询价案例](examples/tumbler.md)
+- **正在做网站**　[十步项目流程与 90 天排期](workflow/README.md) · [22 份模板](templates/README.md) · [保温杯询价案例](workflow/tumbler.md)
 - **查具体问题**　[13 篇专项指南](guide/README.md) · [离线网址检查工具](tools/README.md)
-
-<details>
-<summary>展开 18 节配套课，查看每课要完成的任务</summary>
-
-| 学习单元 | 逐课阅读 | 你会完成什么 |
-|---|---|---|
-| 一　SEO 诊断 | [01 业务访谈](course/01-interview.md) · [02 GSC 和 GA4](course/02-measure.md) · [03 全站审计](course/03-diagnose.md) | 从 9 个网址里找到 6 条技术提示，判断优先级 |
-| 二　关键词规划 | [04 关键词库](course/04-keywords.md) · [05 竞品与结果页分析](course/05-serp.md) | 给 12 条查询分配页面，判断是否另建价格页 |
-| 三　技术优化 | [06 WordPress 建站](course/06-website.md) · [07 收录与技术修复](course/07-fixes.md) · [08 国际站和电商](course/08-global.md) | 搭建样板、修正规范网址、验证语言与商品路径 |
-| 四　内容建设 | [09 分类与产品](course/09-product.md) · [10 应用、案例与 FAQ](course/10-solution.md) · [11 英文文章](course/11-article.md) · [12 内链与发布](course/12-internal.md) | 从内部资料写出英文采购内容，打通询价路径 |
-| 五　站外引用 | [13 高权重外链](course/13-links.md) · [14 AI SEO、AEO 与 GEO](course/14-geo.md) | 对比 5 个渠道，检查链接和 AI 引用是否准确 |
-| 六　数据复盘 | [15 询盘与成本](course/15-report.md) · [16 流量下降与恢复](course/16-recovery.md) | 解释点击增长 70% 而有效询盘减少的现象 |
-| 渠道选修 | [17 Google Ads](course/17-ads.md) · [18 海外社媒与 TikTok](course/18-social.md) | 算广告询盘成本，把一份资料改成帖子和视频分镜 |
-
-</details>
-
-<details>
-<summary>展开项目执行顺序与交付表</summary>
-
-| 操作步骤 | 阶段 | 交付成果 | 动手填 |
-|---|---|---|---|
-| [01　确定市场、产品和获客目标](workflow/01-scope.md) | 定方向 | 项目范围与有效询盘定义 | [范围表](templates/scope.csv) |
-| [02　配置统计并保存基线](workflow/02-baseline.md) | 定方向 | 指标定义、测试记录和改动前数据 | [指标表](templates/metrics.csv) |
-| [03　全站 SEO 审计与问题分级](workflow/03-audit.md) | 做诊断 | 问题单、保护清单和紧急修复项 | [问题单](templates/issues.csv) |
-| [04　研究市场、竞品和关键词](workflow/04-research.md) | 做诊断 | 关键词组和竞品差距表 | [竞品表](templates/competitors.csv) |
-| [05　设计网站架构和执行计划](workflow/05-plan.md) | 定方案 | 页面映射、内链路径和排期 | [排期表](templates/plan.csv) |
-| [06　落实技术 SEO 与迁移修复](workflow/06-technical.md) | 站内实施 | 技术改动、复测记录和回退方案 | [网址清单](templates/audit.csv) |
-| [07　优化页面并生产内容](workflow/07-onpage.md) | 站内实施 | 可预览的页面和事实审核记录 | [单页卡](templates/onpage.md) |
-| [08　上线验收与询盘测试](workflow/08-launch.md) | 上线验收 | 上线日志、转化测试和索引观察清单 | [发布表](templates/release.csv) |
-| [09　开展站外推广与品牌建设](workflow/09-authority.md) | 站外推广 | 渠道台账与展示页核验 | [渠道表](templates/outreach.csv) |
-| [10　复盘表现并启动下一轮](workflow/10-review.md) | 持续优化 | 月报、验证结论与下一轮任务 | [月报](templates/monthly.md) |
-
-**哪些事可以同时做？** 市场定下来，就可以一边核对统计数据，一边检查网站、调研需求。页面规划好后，开发人员修复技术问题，编辑准备内容，双方在第 08 步一起验收。遇到线上故障，先排除故障。从第 02 步起，数据监测要一直做下去。
-
-</details>
 
 [风暴增长官网](https://www.stormyincrement.com/) · [反馈问题](https://github.com/xuansc/stormyincrement-google-seo-guide/issues)

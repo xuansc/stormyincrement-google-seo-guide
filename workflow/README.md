@@ -2,7 +2,7 @@
 
 想跟着例子学，可以先读[风暴增长 18 课实战教程](../course/README.md)。要是已经接手了网站，就按下面的步骤分工。
 
-[全书目录](../README.md) · [复制项目执行表](../templates/project.csv) · [看完整演练](../examples/tumbler.md)
+[全书目录](../README.md) · [复制项目执行表](../templates/project.csv) · [保温杯询价案例](tumbler.md)
 
 ## 十步总览
 
