@@ -1,4 +1,6 @@
-# 05 · 把一个真实问题写成有用的文章
+# 把一个真实问题写成有用的文章
+
+[专题索引](README.md) · [第 07 步 · 优化页面并生产内容](../workflow/07-onpage.md)
 
 > 读者问 “Can I mix two logo designs in one tumbler order?”。他最需要知道的是两个图案能否合并计算起订量。写完一整段不锈钢的优点，仍然没回答他。
 
