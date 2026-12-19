@@ -1,6 +1,6 @@
 # 怎样安排第一个 SEO 周期
 
-需要跟着实例学习时，先打开[风暴增长 18 课实战教程](../course/README.md)。已经准备执行时，用下方路线分派工作。
+想跟着例子学，可以先读[风暴增长 18 课实战教程](../course/README.md)。要是已经接手了网站，就按下面的步骤分工。
 
 [全书目录](../README.md) · [复制项目执行表](../templates/project.csv) · [看完整演练](../examples/tumbler.md)
 

@@ -8,7 +8,7 @@
 
 ## 把一页目录拆开
 
-设想纸质目录上有材料介绍、板与棒两张图、表格、通用脚注和版本日期。先在复印件上做记号。凡是所有型号都要看的，放在分类。只有对应版本才成立的，放在详情。跨产品比较需要的，做成指南。和交易条件有关但还没确认的，留给销售审核。
+假设纸质目录里有材料介绍、板材和棒材的图片、表格、通用脚注和版本日期。拿一份复印件，标出每项资料该放在哪儿。所有型号通用的放在分类页，只适用于某个版本的放在详情页。买家要对照几种产品才能选，就把比较方法写成指南。交易条件还没确认的，留给销售审核。
 
 分类最重要的一张表不需要几十列。对于眼前这笔需求，三行就能帮助买家选对路。
 
@@ -23,7 +23,7 @@
 > **Which form do you need?**<br>
 > Select sheet or rod if you plan to machine the material yourself. For finished components, identify the drawing revision and the quantity of parts you need. If you are comparing both options, ask for separate prices and specify the same delivery destination.
 
-这段文字比展现产品广度更重要的作用，是允许用户在还没选好方案时继续前进。它也没有替厂方承诺某项公差、交期或现货。
+读完这段话，还在犹豫买板材还是订成品的采购员，也知道接下来该怎么问。工厂既介绍了能供哪些产品，也没有贸然承诺公差、交期或现货。
 
 ## 详情页具体要细到什么程度
 

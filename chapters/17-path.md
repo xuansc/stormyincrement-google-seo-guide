@@ -12,7 +12,7 @@
 
 > Buying material for your own workshop? [Check the fields for a sheet enquiry](https://example.com/products/ptfe-sheet/). If the drawing specifies the finished component, [review the drawing requirements](https://example.com/services/drawing-review/) before sending files.
 
-两个链接服务于两种下一步。链接数量只是结果。假如网站实际不接加工，第二处就应改成供货范围说明，不能指向一张万能联系表。
+想买板材和想订成品的读者，接下来要做的事不同，所以这里用了两个链接。如果工厂不接加工，第二处就改为说明能供哪些材料，别把人引到一张什么需求都能填的联系表上。
 
 ## 画一张有方向的关系表
 
@@ -27,7 +27,7 @@
 
 ## 修旧文章要保护什么
 
-先取有稳定访问或外部引用的旧文章。检查正文上下两句，保留原发布日期和已有有用内容。若原文承诺“下载完整图纸”，新目标只允许申请审核，则锚文本也要改。仅替换地址会留下错误承诺。
+先挑有稳定访问量或有人引用的旧文章。读一读链接前后的句子，保留原发布日期和仍然有用的内容。如果原文写着“下载完整图纸”，新页面却只能申请审核，就得连锚文本一起改。只换网址，读者点进去还是找不到承诺的图纸。
 
 在[内链表](../templates/links.csv)注明来源段落、旧目标、真实新地址和核对结果。用浏览器测试页面锚点、返回键、语言对应和手机显示。站内链接不要附加用于外部推广的跟踪参数。可抓取格式见 [Google 链接建议](https://developers.google.com/search/docs/crawling-indexing/links-crawlable)。
 
