@@ -1,6 +1,6 @@
 # 09 · 开展站外推广与品牌建设
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/outreach.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/outreach.csv)
 
 **负责人**　市场人员、运营　　**开始前准备**　稳定的落地页和可公开的资料
 

@@ -1,6 +1,6 @@
 # 02 · 配置统计并保存基线
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/metrics.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/metrics.csv)
 
 **负责人**　运营、开发　　**开始前准备**　项目范围、网站和数据访问权限
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="1080" height="460" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title>三条路径可以共用一个产品地址</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#91aaa9"/></marker></defs>
+<rect x="0" y="0" width="1080" height="460" rx="20" fill="#f1f6f5"/>
+<rect x="44" y="35" width="6" height="23" rx="2" fill="#006f65"/>
+<text x="65" y="55" text-anchor="start" fill="#006f65" font-size="20" font-weight="700">风暴增长    /    外贸 SEO 图解</text>
+<text x="1035" y="55" text-anchor="end" fill="#456270" font-size="20" font-weight="600">第 07 章</text>
+<text x="43" y="113" text-anchor="start" fill="#112f40" font-size="36" font-weight="700">三条路径可以共用一个产品地址</text>
+<rect x="45" y="145" width="339" height="82" rx="12" fill="white"/>
+<text x="213" y="195" text-anchor="middle" fill="#006f65" font-size="25" font-weight="700">产品目录</text>
+<path d="M384 186H461 V284" stroke="#91aaa9" fill="none" stroke-width="3" />
+<rect x="45" y="243" width="339" height="82" rx="12" fill="white"/>
+<text x="213" y="293" text-anchor="middle" fill="#006f65" font-size="25" font-weight="700">材料专题</text>
+<path d="M384 284H461 V284" stroke="#91aaa9" fill="none" stroke-width="3" />
+<rect x="45" y="341" width="339" height="82" rx="12" fill="white"/>
+<text x="213" y="391" text-anchor="middle" fill="#006f65" font-size="25" font-weight="700">应用指南</text>
+<path d="M384 382H461 V284" stroke="#91aaa9" fill="none" stroke-width="3" />
+<path d="M461 284 H531" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="546" y="190" width="490" height="188" rx="12" fill="#112f40"/>
+<text x="791" y="267" text-anchor="middle" fill="white" font-size="30" font-weight="700">板材主页面</text>
+<text x="791" y="319" text-anchor="middle" fill="#bdeee0" font-size="23" font-weight="600">/products/ptfe-sheet/</text>
+</svg>

@@ -1,6 +1,6 @@
 # 03 · 全站 SEO 审计与问题分级
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/issues.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/issues.csv)
 
 **负责人**　SEO 负责人、开发　　**开始前准备**　网址清单、基线、站点模板
 

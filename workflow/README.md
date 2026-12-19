@@ -2,7 +2,24 @@
 
 需要跟着实例学习时，先打开[风暴增长 18 课实战教程](../course/README.md)。已经准备执行时，用下方路线分派工作。
 
-[十步总览](../README.md) · [复制项目执行表](../templates/project.csv) · [看完整演练](../examples/tumbler.md)
+[全书目录](../README.md) · [复制项目执行表](../templates/project.csv) · [看完整演练](../examples/tumbler.md)
+
+## 十步总览
+
+| 操作步骤 | 阶段 | 交付成果 | 动手填 |
+|---|---|---|---|
+| [01　确定市场、产品和获客目标](01-scope.md) | 定方向 | 项目范围与有效询盘定义 | [范围表](../templates/scope.csv) |
+| [02　配置统计并保存基线](02-baseline.md) | 定方向 | 指标定义、测试记录和改动前数据 | [指标表](../templates/metrics.csv) |
+| [03　全站 SEO 审计与问题分级](03-audit.md) | 做诊断 | 问题单、保护清单和紧急修复项 | [问题单](../templates/issues.csv) |
+| [04　研究市场、竞品和关键词](04-research.md) | 做诊断 | 关键词组和竞品差距表 | [竞品表](../templates/competitors.csv) |
+| [05　设计网站架构和执行计划](05-plan.md) | 定方案 | 页面映射、内链路径和排期 | [排期表](../templates/plan.csv) |
+| [06　落实技术 SEO 与迁移修复](06-technical.md) | 站内实施 | 技术改动、复测记录和回退方案 | [网址清单](../templates/audit.csv) |
+| [07　优化页面并生产内容](07-onpage.md) | 站内实施 | 可预览的页面和事实审核记录 | [单页卡](../templates/onpage.md) |
+| [08　上线验收与询盘测试](08-launch.md) | 上线验收 | 上线日志、转化测试和索引观察清单 | [发布表](../templates/release.csv) |
+| [09　开展站外推广与品牌建设](09-authority.md) | 站外推广 | 渠道台账与展示页核验 | [渠道表](../templates/outreach.csv) |
+| [10　复盘表现并启动下一轮](10-review.md) | 持续优化 | 月报、验证结论与下一轮任务 | [月报](../templates/monthly.md) |
+
+**哪些可以并行？** 确定市场后，统计核验、网站审计和需求调研可以同时推进。完成页面规划后，开发修技术问题，编辑准备内容。两边在第 08 步一起验收。线上故障优先处理，数据监测从第 02 步持续进行。
 
 ## 接手时先选路线
 

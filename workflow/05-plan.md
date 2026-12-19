@@ -1,6 +1,6 @@
 # 05 · 设计网站架构和执行计划
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/plan.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/plan.csv)
 
 **负责人**　SEO 负责人、编辑　　**开始前准备**　审计结果、关键词组、可用人力
 

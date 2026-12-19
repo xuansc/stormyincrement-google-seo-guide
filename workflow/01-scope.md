@@ -1,6 +1,6 @@
 # 01 · 确定市场、产品和获客目标
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/scope.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/scope.csv)
 
 **负责人**　业务负责人、销售　　**开始前准备**　产品目录、已成交和未能报价的询盘
 

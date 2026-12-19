@@ -1,6 +1,6 @@
 # 10 · 复盘表现并启动下一轮
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/monthly.md)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/monthly.md)
 
 **负责人**　运营、销售、项目负责人　　**开始前准备**　基线、上线记录和销售反馈
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="1080" height="460" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title>同一个询价词，三种不同的竞争</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#91aaa9"/></marker></defs>
+<rect x="0" y="0" width="1080" height="460" rx="20" fill="#f1f6f5"/>
+<rect x="44" y="35" width="6" height="23" rx="2" fill="#006f65"/>
+<text x="65" y="55" text-anchor="start" fill="#006f65" font-size="20" font-weight="700">风暴增长    /    外贸 SEO 图解</text>
+<text x="1035" y="55" text-anchor="end" fill="#456270" font-size="20" font-weight="600">第 04 章</text>
+<text x="43" y="113" text-anchor="start" fill="#112f40" font-size="36" font-weight="700">同一个询价词，三种不同的竞争</text>
+<rect x="44" y="145" width="992" height="85" rx="12" fill="white"/>
+<rect x="44" y="145" width="285" height="85" rx="12" fill="#112f40"/>
+<text x="64" y="196" text-anchor="start" fill="white" font-size="24" font-weight="700">工厂</text>
+<text x="355" y="197" text-anchor="start" fill="#112f40" font-size="24" font-weight="600">判断能否生产</text>
+<path d="M653 187h44" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="731" y="196" text-anchor="start" fill="#456270" font-size="23" font-weight="500">看技术审核入口</text>
+<rect x="44" y="243" width="992" height="85" rx="12" fill="white"/>
+<rect x="44" y="243" width="285" height="85" rx="12" fill="#d7ebe7"/>
+<text x="64" y="294" text-anchor="start" fill="#006f65" font-size="24" font-weight="700">经销商</text>
+<text x="355" y="295" text-anchor="start" fill="#112f40" font-size="24" font-weight="600">核对现有规格</text>
+<path d="M653 285h44" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="731" y="294" text-anchor="start" fill="#456270" font-size="23" font-weight="500">看库存与供货说明</text>
+<rect x="44" y="341" width="992" height="85" rx="12" fill="white"/>
+<rect x="44" y="341" width="285" height="85" rx="12" fill="#d7ebe7"/>
+<text x="64" y="392" text-anchor="start" fill="#006f65" font-size="24" font-weight="700">资料站</text>
+<text x="355" y="393" text-anchor="start" fill="#112f40" font-size="24" font-weight="600">理解规格怎么读</text>
+<path d="M653 383h44" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="731" y="392" text-anchor="start" fill="#456270" font-size="23" font-weight="500">看图例与资料版本</text>
+</svg>

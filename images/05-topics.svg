@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="1080" height="460" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title>从产品名展开买家的下一问</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#91aaa9"/></marker></defs>
+<rect x="0" y="0" width="1080" height="460" rx="20" fill="#f1f6f5"/>
+<rect x="44" y="35" width="6" height="23" rx="2" fill="#006f65"/>
+<text x="65" y="55" text-anchor="start" fill="#006f65" font-size="20" font-weight="700">风暴增长    /    外贸 SEO 图解</text>
+<text x="1035" y="55" text-anchor="end" fill="#456270" font-size="20" font-weight="600">第 05 章</text>
+<text x="43" y="113" text-anchor="start" fill="#112f40" font-size="36" font-weight="700">从产品名展开买家的下一问</text>
+<rect x="44" y="203" width="340" height="162" rx="12" fill="#112f40"/>
+<text x="71" y="270" text-anchor="start" fill="white" font-size="31" font-weight="700">PTFE 板材</text>
+<text x="71" y="317" text-anchor="start" fill="#bdeee0" font-size="23" font-weight="500">买家准备提交需求</text>
+<path d="M384 284 H442 V208H494" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="510" y="145" width="526" height="126" rx="12" fill="white"/>
+<text x="530" y="197" text-anchor="start" fill="#006f65" font-size="26" font-weight="700">买材料</text>
+<text x="739" y="197" text-anchor="start" fill="#112f40" font-size="23" font-weight="600">选择形态和数量</text>
+<text x="530" y="240" text-anchor="start" fill="#456270" font-size="23" font-weight="500">查看供料清单</text>
+<path d="M384 284 H442 V357H494" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="510" y="294" width="526" height="126" rx="12" fill="white"/>
+<text x="530" y="346" text-anchor="start" fill="#006f65" font-size="26" font-weight="700">买成品</text>
+<text x="739" y="346" text-anchor="start" fill="#112f40" font-size="23" font-weight="600">确认是否接受审图</text>
+<text x="530" y="389" text-anchor="start" fill="#456270" font-size="23" font-weight="500">查看文件要求</text>
+</svg>

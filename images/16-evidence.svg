@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 460" width="1080" height="460" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif"><title>一条可以追溯的页面表述</title><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#91aaa9"/></marker></defs>
+<rect x="0" y="0" width="1080" height="460" rx="20" fill="#f1f6f5"/>
+<rect x="44" y="35" width="6" height="23" rx="2" fill="#006f65"/>
+<text x="65" y="55" text-anchor="start" fill="#006f65" font-size="20" font-weight="700">风暴增长    /    外贸 SEO 图解</text>
+<text x="1035" y="55" text-anchor="end" fill="#456270" font-size="20" font-weight="600">第 16 章</text>
+<text x="43" y="113" text-anchor="start" fill="#112f40" font-size="36" font-weight="700">一条可以追溯的页面表述</text>
+<rect x="43" y="163" width="225" height="246" rx="12" fill="white"/>
+<text x="64" y="211" text-anchor="start" fill="#006f65" font-size="22" font-weight="700">01</text>
+<text x="64" y="260" text-anchor="start" fill="#112f40" font-size="31" font-weight="700">来源</text>
+<text x="64" y="323" text-anchor="start" fill="#006f65" font-size="24" font-weight="600">目录修订版</text>
+<text x="64" y="368" text-anchor="start" fill="#456270" font-size="22" font-weight="500">标好日期</text>
+<path d="M264 282 h28" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="299" y="163" width="225" height="246" rx="12" fill="white"/>
+<text x="320" y="211" text-anchor="start" fill="#006f65" font-size="22" font-weight="700">02</text>
+<text x="320" y="260" text-anchor="start" fill="#112f40" font-size="31" font-weight="700">核实</text>
+<text x="320" y="323" text-anchor="start" fill="#006f65" font-size="24" font-weight="600">负责人审阅</text>
+<text x="320" y="368" text-anchor="start" fill="#456270" font-size="22" font-weight="500">标适用范围</text>
+<path d="M520 282 h28" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="555" y="163" width="225" height="246" rx="12" fill="white"/>
+<text x="576" y="211" text-anchor="start" fill="#006f65" font-size="22" font-weight="700">03</text>
+<text x="576" y="260" text-anchor="start" fill="#112f40" font-size="31" font-weight="700">发布</text>
+<text x="576" y="323" text-anchor="start" fill="#006f65" font-size="24" font-weight="600">把限制写近</text>
+<text x="576" y="368" text-anchor="start" fill="#456270" font-size="22" font-weight="500">给资料入口</text>
+<path d="M776 282 h28" stroke="#91aaa9" fill="none" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="811" y="163" width="225" height="246" rx="12" fill="#112f40"/>
+<text x="832" y="211" text-anchor="start" fill="#8de2cc" font-size="22" font-weight="700">04</text>
+<text x="832" y="260" text-anchor="start" fill="white" font-size="31" font-weight="700">更新</text>
+<text x="832" y="323" text-anchor="start" fill="#c9fff2" font-size="24" font-weight="600">新版替代</text>
+<text x="832" y="368" text-anchor="start" fill="white" font-size="22" font-weight="500">追查旧引用</text>
+</svg>

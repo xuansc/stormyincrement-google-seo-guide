@@ -1,6 +1,6 @@
 # 08 · 上线验收与询盘测试
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/release.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/release.csv)
 
 **负责人**　发布人、开发、销售　　**开始前准备**　已审草稿、技术复测和发布权限
 

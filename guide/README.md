@@ -1,6 +1,6 @@
 # 风暴增长实战专题
 
-[返回十步流程](../README.md) · [按网站现状选路线](../workflow/README.md) · [工作模板](../templates/README.md)
+[全书目录](../README.md) · [按网站现状选路线](../workflow/README.md) · [工作模板](../templates/README.md)
 
 | 现在遇到的情况 | 第一个动作 | 接着看 |
 |---|---|---|

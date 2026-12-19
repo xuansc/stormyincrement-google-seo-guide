@@ -1,6 +1,6 @@
 # 04 · 研究市场、竞品和关键词
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/competitors.csv)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/competitors.csv)
 
 **负责人**　研究人员、销售　　**开始前准备**　优先产品、真实问法、现有查询
 

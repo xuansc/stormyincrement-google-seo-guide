@@ -1,6 +1,6 @@
 # 07 · 优化页面并生产内容
 
-[流程总览](../README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/onpage.md)
+[流程总览](README.md) · [项目执行表](../templates/project.csv) · [本步工作表](../templates/onpage.md)
 
 **负责人**　编辑、工程师、销售　　**开始前准备**　已分配的词组、产品资料、页面任务
 
