@@ -10,6 +10,9 @@ const steps = readdirSync(new URL('workflow/', base)).filter(f => /^\d\d-/.test(
 test('十步流程、执行表、示例和交接链接相互对应', () => {
   const [, ...rows] = parseCSV(read('templates/project.csv'));
   assert.equal(rows.length, 10);
+  for (const entry of ['workflow/README.md', 'workflow/tumbler.md']) {
+    assert.ok(read('README.md').includes('](' + entry + ')'), entry);
+  }
   assert.equal(steps.length, rows.length);
   for (const [i, [id, title, , , template]] of rows.entries()) {
     const page = read('workflow/' + steps[i]);
@@ -19,13 +22,13 @@ test('十步流程、执行表、示例和交接链接相互对应', () => {
     assert.ok(page.includes('## 交接检查'));
     if (i > 0) assert.ok(page.includes('(' + steps[i-1] + ')'));
     if (i < steps.length - 1) assert.ok(page.includes('(' + steps[i+1] + ')'));
-    for (const file of ['README.md', 'examples/tumbler.md'])
-      assert.ok(read(file).includes('workflow/' + steps[i]), file + ' → ' + id);
+    for (const file of ['workflow/README.md', 'workflow/tumbler.md'])
+      assert.ok(read(file).includes('](' + steps[i] + ')'), file + ' → ' + id);
   }
 });
 
 test('表格列数一致且所有本地文档链接有效', () => {
-  for (const dir of ['', 'chapters/', 'guide/', 'workflow/', 'templates/', 'examples/', 'tools/', 'course/', 'course/lab/', 'course/answers/']) {
+  for (const dir of ['', 'chapters/', 'guide/', 'workflow/', 'templates/', 'images/', 'tools/', 'course/', 'course/lab/', 'course/answers/']) {
     for (const name of readdirSync(new URL(dir, base))) {
       const file = dir + name;
       if (name.endsWith('.csv')) {

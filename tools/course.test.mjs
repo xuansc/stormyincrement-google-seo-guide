@@ -11,10 +11,11 @@ const sum = (rows, col) => rows.reduce((n, r) => n + Number(r[col]), 0);
 test('课程顺序、练习和答案', () => {
   const pages = readdirSync(base).filter(name => /^\d\d-/.test(name)).sort();
   assert.equal(pages.length, 18);
+  assert.ok(read('../README.md').includes('](course/README.md)'));
+  const lessons = [...read('README.md').matchAll(/^\| \[.*?\]\((\d\d-[-\w]+\.md)\)/gm)].map(m => m[1]);
+  assert.deepEqual(lessons, pages);
   for (const [i, page] of pages.entries()) {
     const body = read(page);
-    assert.ok(read('README.md').includes(page));
-    assert.ok(read('../README.md').includes('course/' + page));
     assert.ok(body.includes('## 课后实操'));
     assert.ok(body.includes('<details>') && body.includes('</details>'));
     assert.ok(body.includes(pages[i + 1] ?? 'final.md'));
