@@ -1,4 +1,5 @@
 # 本地工作资料放在 private/ 或仓库外
+# 仓库根目录下的导出文件和 SEO 缓存也不提交
 /private/
 /exports/
 /.seo-cache/

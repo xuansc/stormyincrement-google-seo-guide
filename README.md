@@ -6,7 +6,7 @@
 
 这件事没问清，买家就可能看不懂销售报的两个总价。做网站也一样。买家想买材料、找人加工，还是比较两种方案？答案决定了该选哪些关键词、网页上该放什么。我们从这封邮件讲起，跟着采购员找产品、请工程师核对资料、向销售询价，最后再看哪些生意是从 Google 搜索来的。
 
-**[开始阅读](chapters/00-01-start.md)　·　[全书大纲](OUTLINE.md)　·　[配套实操课](course/README.md)　·　[下载全书与练习 ZIP](https://github.com/xuansc/stormyincrement-google-seo-guide/archive/refs/heads/main.zip)**
+**[开始阅读](chapters/00-01-start.md)　·　[全书大纲](OUTLINE.md)　·　[图解索引](images/README.md)　·　[配套实操课](course/README.md)　·　[下载全书与练习 ZIP](https://github.com/xuansc/stormyincrement-google-seo-guide/archive/refs/heads/main.zip)**
 
 ![从搜索到报价，买家需要找到采购入口、核对资料版本，再分项提交需求。](images/00-02-map.svg)
 

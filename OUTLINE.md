@@ -4,7 +4,13 @@
 
 **接手一个老网站，先做什么？** 书里先讲买家为什么需要某个页面。实际接手时，先[记下改动前的数据](workflow/02-baseline.md)。如果网站出了故障，优先[让买家能正常浏览和询价](workflow/06-technical.md)，不用等读完全书再动手。
 
-企业负责人可以先读第 1、2、12、18、22 章。编辑可以读完第 3、5、6 章再看第四篇。负责开发的同事，建议先读第 7 至 11 章，再看第 17、21 章。每章都附有实操课，方便你换一条产品线练手。
+| 你的工作 | 从哪儿读起 | 接着看 |
+|---|---|---|
+| 企业负责人 | [第 1 章](chapters/01-outcome.md)和[第 2 章](chapters/02-buyers.md)，看买家怎么找供应商 | [第 12 章](chapters/12-priority.md)排优先级，[第 18 章](chapters/18-trust.md)看买家怎么核实工厂，[第 22 章](chapters/22-review.md)看询盘质量 |
+| 内容编辑 | [第 3 章](chapters/03-intent.md)弄清搜索意图，[第 5 章](chapters/05-topics.md)和[第 6 章](chapters/06-ownership.md)规划页面 | 从[第四篇](chapters/12-priority.md)开始写产品页和采购指南 |
+| 网站开发 | 从[第 7 章](chapters/07-urls.md)读到[第 11 章](chapters/11-mobile.md)，检查网址、收录和手机体验 | [第 17 章](chapters/17-path.md)检查询价路径，[第 21 章](chapters/21-scale.md)准备批量建页 |
+
+每章都附有实操课，方便你换一条产品线练手。
 
 ## 序篇　从一封无法报价的邮件开始
 
