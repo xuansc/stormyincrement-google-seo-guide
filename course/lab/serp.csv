@@ -1,0 +1,13 @@
+词组,自然序号,网址,页面任务,可见证据
+工业滤芯供应商,1,https://a.example/catalog/,比较系列,产品矩阵
+工业滤芯供应商,2,https://b.example/cartridges/,按类型选择,过滤条件表
+工业滤芯供应商,3,https://c.example/suppliers/,查找企业,行业名录
+工业滤芯供应商,4,https://d.example/filters/,提交需求,询价清单
+工业滤芯价格,1,https://b.example/cartridges/,按类型选择,过滤条件表
+工业滤芯价格,2,https://d.example/filters/,提交需求,询价清单
+工业滤芯价格,3,https://a.example/catalog/,比较系列,产品矩阵
+工业滤芯价格,4,https://e.example/cost/,估算成本,成本构成表
+滤芯端部类型,1,https://a.example/ends/,识别端部,图例
+滤芯端部类型,2,https://b.example/cartridges/,按类型选择,过滤条件表
+滤芯端部类型,3,https://c.example/photos/,核查接口,标注照片
+滤芯端部类型,4,https://f.example/manual/,比对尺寸,图纸

@@ -25,7 +25,7 @@ test('十步流程、执行表、示例和交接链接相互对应', () => {
 });
 
 test('表格列数一致且所有本地文档链接有效', () => {
-  for (const dir of ['', 'guide/', 'workflow/', 'templates/', 'examples/', 'tools/']) {
+  for (const dir of ['', 'guide/', 'workflow/', 'templates/', 'examples/', 'tools/', 'course/', 'course/lab/', 'course/answers/']) {
     for (const name of readdirSync(new URL(dir, base))) {
       const file = dir + name;
       if (name.endsWith('.csv')) {

@@ -1,0 +1,6 @@
+候选,来源,分类,目标,拟用或已见锚文本,属性,当前结论,计入新增链接,下一步
+A,https://news.example/submit/,付费指定锚文本,无,未采用,未知,不接受原条件,否,保留筛选原因
+B,https://assoc.example/resources/,编辑引用,https://example.com/guides/two-lines/,Two-line enquiry worksheet,课堂假设为普通链接,假设已匿名核验且目标可用,是,记录复查日期并确认是否首次引用
+C,https://dealer.example/parts/,经销商链接修复,https://example.com/cartridges/,Industrial filter cartridges,课堂假设为普通链接,假设原链接已更新,否,保留旧址跳转
+D,https://expo.example/list/,展商档案,待审核,未知,未知,只有回执,否,等最终展示页
+E,https://media.example/article/,品牌提及,无,无,不适用,纯文字提及,否,保留准确性核验记录

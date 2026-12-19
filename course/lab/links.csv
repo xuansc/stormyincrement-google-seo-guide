@@ -1,0 +1,6 @@
+候选,类型,来源,模拟评分,读者,编辑条件,核验情况
+A,综合投稿,https://news.example/submit/,89,混合,收费且要求精确词普通链接,栏目充斥无关稿件
+B,协会资料,https://assoc.example/resources/,42,设备维护人员,编辑审查且需要原始表格,可匿名读
+C,经销商,https://dealer.example/parts/,35,既有客户,核对授权范围,链接仍指向旧址
+D,行业展会,https://expo.example/list/,61,工业买家,签约展商可提交,只有提交回执
+E,技术媒体,https://media.example/article/,58,采购工程师,独立编辑,仅提到品牌

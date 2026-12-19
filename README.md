@@ -1,12 +1,34 @@
 # 风暴增长谷歌SEO优化指南
 
-这套 **B2B SEO 项目流程** 供中国制造企业的外贸、运营和建站团队共同使用。从确定目标市场、检查网站，到销售核实有效询盘，团队可以逐步记录每次改动的依据和结果。
+**从一封英文询盘开始，学会给中国制造企业的外贸独立站做 Google SEO。**
 
-**第一次接手项目**　先[选择项目路线](workflow/README.md)，再复制[十步执行表](templates/project.csv)。每做完一步，填上负责人、证据和复查日期。
+> Our old label says “20 in, 5 micron”. We need 60 replacements for two water lines in Texas. One housing was changed last year. Can you quote both together?
 
-**已经有具体问题**　直接查[实战专题](guide/README.md)或[离线网址检查工具](tools/README.md)。
+采购要给两条产线买 60 支替换滤芯，其中一台设备去年改过。该用什么关键词找到这位买家？他应该先看产品页还是选型指南？业务员收到什么信息才有条件报价？
 
-[90 天排期](workflow/README.md) · [22 份工作模板](templates/README.md) · [保温杯项目演练](examples/tumbler.md) · [下载完整指南](https://github.com/xuansc/stormyincrement-google-seo-guide/archive/refs/heads/main.zip)
+跟着这笔模拟采购完成 **16 课 SEO 主课和 2 课渠道选修**。你会看到完整的英文页面、技术修改前后对照、外链联络信，以及从原始数据算到有效询盘的月报。每课都有练习和可展开的答案。
+
+**[从第一课开始](course/01-interview.md)　·　[全部课程](course/README.md)　·　[领取练习数据](course/lab/README.md)　·　[查看五份交付成品](course/answers/README.md)　·　[下载完整教程 ZIP](https://github.com/xuansc/stormyincrement-google-seo-guide/archive/refs/heads/main.zip)**
+
+## 跟着风暴增长的服务学实操
+
+按照[官网谷歌 SEO 服务](https://www.stormyincrement.com/fu-wu/gu-ge-seo/)的六个环节安排主课。没有真实网站也可以先用随课文件做题。课堂上的企业、数据与成效演算均为模拟材料。
+
+| 学习单元 | 逐课阅读 | 你会完成什么 |
+|---|---|---|
+| 一　SEO 诊断 | [01 业务访谈](course/01-interview.md) · [02 GSC 和 GA4](course/02-measure.md) · [03 全站审计](course/03-diagnose.md) | 从 9 个网址里找到 6 条技术提示，判断优先级 |
+| 二　关键词规划 | [04 关键词库](course/04-keywords.md) · [05 竞品与结果页分析](course/05-serp.md) | 给 12 条查询分配页面，判断是否另建价格页 |
+| 三　技术优化 | [06 WordPress 建站](course/06-website.md) · [07 收录与技术修复](course/07-fixes.md) · [08 国际站和电商](course/08-global.md) | 搭建样板、修正规范网址、验证语言与商品路径 |
+| 四　内容建设 | [09 分类与产品](course/09-product.md) · [10 应用、案例与 FAQ](course/10-solution.md) · [11 英文文章](course/11-article.md) · [12 内链与发布](course/12-internal.md) | 从内部资料写出英文采购内容，打通询价路径 |
+| 五　站外引用 | [13 高权重外链](course/13-links.md) · [14 AI SEO、AEO 与 GEO](course/14-geo.md) | 对比 5 个渠道，检查链接和 AI 引用是否准确 |
+| 六　数据复盘 | [15 询盘与成本](course/15-report.md) · [16 流量下降与恢复](course/16-recovery.md) | 解释点击增长 70% 而有效询盘减少的现象 |
+| 渠道选修 | [17 Google Ads](course/17-ads.md) · [18 海外社媒与 TikTok](course/18-social.md) | 算广告询盘成本，把一份资料改成帖子和视频分镜 |
+
+**[结课作业](course/final.md)**　换到工程塑料或多名称产品目录，检验你能否独立做出一套方案。附两种参考解法与自评标准。
+
+## 把教程用在自己的站上
+
+新站、老站、迁站和故障排查请先[选择项目路线并查看 90 天排期](workflow/README.md)。团队可以直接使用[十步执行表](templates/project.csv)和[22 份工作模板](templates/README.md)。遇到具体问题时，查[13 篇实战专题](guide/README.md)或运行[离线网址检查工具](tools/README.md)。
 
 ## 一个 SEO 项目怎么做
 

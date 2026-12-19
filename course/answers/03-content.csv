@@ -1,0 +1,6 @@
+编号,来源或作品,对应依据,目标位置,链接文字或动作,目标地址,审核结论,下一次检查
+E1,型号矩阵,K5,分类表B行,Review the FC20-B end configuration,/cartridges/fc20-b/,复测清单已发现入口,手机点击与跳转
+E2,FC20-A产品页,K4,资料段落,Request the current reference drawing,/quote/,先确认能否提供再发布,图纸版本更新时
+E3,双线询价指南,K2,标签说明,Compare the FC20 references,/cartridges/,文案示例待审,核对分类矩阵
+E4,双线询价指南,K2,邮件模板后,Send your enquiry,/quote/,待真实收件验证,上线当日
+E5,应用页,K8,水处理小节,查看现有系列,/cartridges/,独立应用页暂缓,取得独立工程资料时

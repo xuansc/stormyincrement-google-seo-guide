@@ -1,0 +1,10 @@
+url,type,status,indexable,canonical,in_sitemap,inlinks,target
+https://example.com/,home,200,yes,https://example.com/,yes,0,
+https://example.com/cartridges/,category,200,yes,https://example.com/cartridges/,yes,3,
+https://example.com/cartridges/fc20-a/,product,200,yes,https://example.com/cartridges/fc20-a/,yes,1,
+https://example.com/cartridges/fc20-b/,product,200,yes,https://example.com/cartridges/fc20-b/,yes,1,
+https://example.com/housings/,category,200,yes,https://example.com/housings/,yes,2,
+https://example.com/guides/size/,article,200,yes,https://example.com/guides/size/,yes,2,
+https://example.com/old-filter/,legacy,301,no,,no,0,https://example.com/cartridges/
+https://example.com/filter/,legacy,301,no,,no,0,https://example.com/cartridges/
+https://example.com/quote/,service,200,yes,https://example.com/quote/,yes,3,
