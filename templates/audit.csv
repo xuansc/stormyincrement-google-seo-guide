@@ -1,0 +1,7 @@
+url,type,status,indexable,canonical,in_sitemap,inlinks,target
+https://example.com/,home,200,yes,https://example.com/,yes,0,
+https://example.com/tumblers/,category,200,yes,https://example.com/tumblers/,no,1,
+https://example.com/tumblers/t500/,product,200,yes,https://example.com/tumblers/,yes,0,
+https://example.com/custom-tumblers/,service,200,yes,https://example.com/custom-tumblers/,yes,2,
+https://example.com/old-order/,legacy,301,no,,yes,1,https://example.com/custom-tumblers/
+https://example.com/guides/mixed-logo-orders/,article,404,yes,,no,1,

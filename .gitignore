@@ -1,0 +1,12 @@
+# 本地工作资料放在 private/ 或仓库外
+/private/
+/exports/
+/.seo-cache/
+.env
+.env.*
+*.log
+*.pem
+*.key
+node_modules/
+.DS_Store
+Thumbs.db
