@@ -1,5 +1,3 @@
-# Codex access test
+# 风暴增长谷歌SEO优化指南
 
-Private GitHub repository for verifying read and write access.
-
-Test ID: 31660e84-c331-406f-bc0f-2218b5505a6a
+这份指南面向中国制造企业的外贸团队，介绍如何通过谷歌搜索优化，让海外采购商找到企业的产品和独立站。
